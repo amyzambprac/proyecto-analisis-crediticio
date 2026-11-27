@@ -1,2 +1,1 @@
-# proyecto-analisis-crediticio
-Análisis de comportamiento crediticio comercial 
+# Análisis de comportamiento crediticio y comercial 
