@@ -1,7 +1,8 @@
 # Análisis de comportamiento crediticio y comercial 
-Rol: Junior Data Analyst
+## Rol: Junior Data Analyst
 
 Caso práctico e hipotético con fines educativos y demostración de uso de herramientas de análisis de datos.
+## Dashboard:
 
 ## Resumen:
 
@@ -24,6 +25,11 @@ Preguntas de la consulta:
 ## Objetivo del análisis:
 
 
+## Herramientas de análisis:
+
+- SQL/PostgreSQL
+- Power BI
+- R Studio
 
 ## Proceso de análisis:
 
