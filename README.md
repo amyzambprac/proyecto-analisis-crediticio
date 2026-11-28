@@ -42,19 +42,17 @@ Preguntas de la consulta:
 
 ### Datos utilizados:
 
-Para este análisis se usaron dos datasets abiertos del sitio web kaggle.com. Este conjunto de datos contiene información sobre pagos en mora, factores demográficos, datos crediticios, historial de pagos y estados de cuenta de clientes de tarjetas de crédito en Taiwán, desde abril de 2005 hasta septiembre de 2005.
+Para este análisis se usó 1 datasets abierto del sitio web kaggle.com. Este conjunto de datos contiene información sobre pagos en mora, factores demográficos, datos crediticios, historial de pagos y estados de cuenta de clientes de tarjetas de crédito en Taiwán, desde abril de 2005 hasta septiembre de 2005.
 
 ### 2. Información de los dataset:
 
 ### Organización del dataset:
 
-Tiene 25 columnas/variables, sin embargo dividiremos en tres tablas solo las variables que usaremos para este análisis:
+Tiene 25 columnas/variables, sin embargo solo usaremos las siguientes variables para este análisis:
 
-Tabla 1. Customers (id, sexo, educación, estado civil, edad)
-
-Tabla 2. Accounts (id del cliente, límite de crédito, default del mes siguiente)
-
-Tabla 3. Monthly_statements (id del cliente, mes, estado de pago, monto facturado, monto pagado)
+Customers (customer_id, sex, education, marriage, age)
+Accounts (account_id, customer_id, credit_limit, default_next_month)
+Monthly_statements (account_id, month_number, payment_status, bill_amount, payment_amount)
 
 ### Relación y estructura de las tablas:
 
