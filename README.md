@@ -1,7 +1,8 @@
 # Análisis de comportamiento crediticio y comercial 
 ## Rol: Junior Data Analyst
 
-Caso práctico e hipotético con fines educativos y demostración de uso de herramientas de análisis de datos.
+*Caso práctico e hipotético con fines educativos y demostración de uso de herramientas de análisis de datos. El caso es ilustrativo, no refleja el mercado actual.*
+
 ## Dashboard:
 
 ## Resumen:
@@ -12,7 +13,7 @@ Caso práctico e hipotético con fines educativos y demostración de uso de herr
 
 El equipo de Crédito de un banco emisor de tarjetas gestiona un portafolio de 30.000 clientes y necesita entender dónde se concentra el riesgo de impago.
 
-El estado actual demuestra que el 22,1% de los clientes incumple el pago al mes siguiente. Hoy no se sabe qué señales anticipan ese incumplimiento ni qué segmentos requieren atención prioritaria.
+Actualmente se quiere saber que clientes incumplirán el pago al mes siguiente. Hoy no se sabe qué señales anticipan ese incumplimiento ni qué segmentos requieren atención prioritaria.
 
 Preguntas de la consulta:
 
@@ -24,6 +25,7 @@ Preguntas de la consulta:
 
 ## Objetivo del análisis:
 
+- Analizar el comportamiento crediticio y de pago de los clientes y construir un modelo estadístico que identifique el riesgo de default, para apoyar la gestión del portafolio y la mitigación de riesgos.
 
 ## Herramientas de análisis:
 
@@ -46,7 +48,9 @@ Para este análisis se usaron dos datasets abiertos del sitio web kaggle.com. Es
 Tiene 25 columnas/variables, sin embargo dividiremos en tres tablas solo las variables que usaremos para este análisis:
 
 Tabla 1. Customers (id, sexo, educación, estado civil, edad)
+
 Tabla 2. Accounts (id del cliente, límite de crédito, default del mes siguiente)
+
 Tabla 3. Monthly_statements (id del cliente, mes, estado de pago, monto facturado, monto pagado)
 
 ### Relación y estructura de las tablas:
