@@ -13,7 +13,7 @@
 
 El equipo de Crédito de un banco emisor de tarjetas gestiona un portafolio de 30.000 clientes y necesita entender dónde se concentra el riesgo de impago.
 
-Actualmente se quiere saber que clientes incumplirán el pago al mes siguiente. Hoy no se sabe qué señales anticipan ese incumplimiento ni qué segmentos requieren atención prioritaria.
+El estado actual: No se sabe que clientes incumplirán el pago al mes siguiente y cuáles son las señales que anticipan ese incumplimiento, además no se conoce qué segmentación de clientes requieren atención prioritaria.
 
 Preguntas de la consulta:
 
@@ -23,10 +23,13 @@ Preguntas de la consulta:
 4. ¿Qué segmentos concentran más riesgo y requieren acción?
 5. ¿Puede un modelo estadístico simple priorizar a los clientes en riesgo?
 
+
 ## Objetivo del análisis:
 
 - Analizar el comportamiento crediticio y de pago de los clientes y construir un modelo estadístico que identifique el riesgo de default, para apoyar la gestión del portafolio y la mitigación de riesgos.
 
+- Calcular la tasa de default global y por segmento (nivel de atraso, límite de crédito, edad) del portafolio.
+  
 ## Herramientas de análisis:
 
 - SQL/PostgreSQL
