@@ -51,7 +51,9 @@ Para este análisis se usó 1 datasets abierto del sitio web kaggle.com. Este co
 Tiene 25 columnas/variables, sin embargo solo usaremos las siguientes variables para este análisis:
 
 Customers (customer_id, sex, education, marriage, age)
+
 Accounts (account_id, customer_id, credit_limit, default_next_month)
+
 Monthly_statements (account_id, month_number, payment_status, bill_amount, payment_amount)
 
 ### Relación y estructura de las tablas:
